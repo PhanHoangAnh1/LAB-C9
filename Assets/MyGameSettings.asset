@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: deb6c9859d9123e459d3a84d5cf39fc7, type: 3}
+  m_Name: MyGameSettings
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  gameVersion: 1.0.0
+  playerBaseSpeed: 5
+  maxLevel: 50
+  themeColor: {r: 0, g: 1, b: 0.011714458, a: 1}
